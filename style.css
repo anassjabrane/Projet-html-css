@@ -1,0 +1,178 @@
+/* Header global */
+.site-header {
+  background: #fff;
+  padding: 16px 32px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Flexbox layout */
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo Calm */
+.logo {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 28px;
+  color: #1F5FA6;
+}
+
+/* Navigation */
+nav {
+  display: flex;               /* Ydir les éléments f ligne */
+  margin-left: auto;           
+  justify-content: flex-end;   /* Y7arkhom l ymin */
+  background-color: #fff;      
+  padding: 10px 20px;          /* Espace intérieur */
+}
+
+nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Liens */
+.nav-links a {
+  text-decoration: none;
+  color: #1F5FA6;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Style normal */
+.login {
+  color: #1F5FA6;               /* bleu Calm */
+  font-weight: 600;             /* texte gras */
+  transition: all 0.3s ease;    /* animation smooth */
+}
+
+/* Hover effect */
+.login:hover {
+  color: #0d3c6e;               /* couleur plus foncée  */
+  text-decoration: underline;   /* underline mli hover */
+  transform: translateY(-2px);  /* lien ytsla3 shwiya */
+}
+
+
+
+/* Bouton CTA */
+.cta {
+  background: #1F5FA6;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+/* Bouton Menu */
+.menu-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #1F5FA6;
+  cursor: pointer;
+}
+
+
+.imgg {
+  width: auto;               /* taswira t3mer largeur kamla */
+  height: 100vh;             /* hauteur fixe */
+  object-fit: cover;         /* taswira t3mer b7al cover */
+  display: flex; 
+  background-size: cover;  
+  width: 100%;     /* n7ayd espace extra */
+  display: block;    
+  justify-content: center;
+align-items: center;
+background-position: center;
+
+}
+
+/* Bloc texte taḥt mnha */
+.hero-text {
+  text-align: center;        /* texte f centre */
+  padding: 40px 20px;        /* espace dakhel bloc texte */
+  background: #fff;          /* fond blanc bach yban n9i */
+}
+
+.hero-text h1 {
+  font-size: 36px;           /* taille titre */
+  margin-bottom: 20px;       /* espace taḥt titre */
+  color: #1F5FA6;            /* couleur bleu Calm */
+}
+
+.hero-text p {
+  font-size: 18px;           /* taille texte */
+  margin-bottom: 20px;       /* espace taḥt paragraphe */
+  color: #333;               /* texte gris foncé */
+}
+
+.btn-primary {
+  background: #1F5FA6;       /* fond bleu Calm */
+  color: #fff;               /* texte blanc */
+  padding: 12px 20px;        /* espace dakhel bouton */
+  border-radius: 8px;        /* coins arrondis */
+  text-decoration: none;     /* n7ayd soulignement */
+  font-weight: bold;         /* texte gras */
+}
+
+
+/* ////////// services syles */
+
+/* Section principale */
+.services {
+  background-color: #f9f9f9;         /*  / background */
+  padding: 30px;                     
+  text-align: center;                /*  text center */
+  font-family: Arial, sans-serif;    
+}
+
+/* Titre principal */
+.services h2 {
+  font-size: 22px;                   /* Taille moyenne /  */
+  color: #333;                       /*  / color mzyan */
+  margin-bottom: 30px;              /* Espace en bas / m */
+}
+
+/* Conteneur des colonnes */
+.service-columns {
+  display: flex;                     /* Affiche les colonnes en ligne / f ligne wa7da */
+  justify-content: space-between;   /* / yfr9 binhom */
+  gap: 20px;                         /* Espace entre les colonnes  */
+}
+
+/* Chaque boîte de service */
+.service-box {
+  background-color: white;          /* / background  */
+  padding: 20px;                    
+  border-radius: 0px;              /*  round */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Ombre légère / shadow khfifa */
+  flex: 1;                          /* Taille égale / kol wahed kif kif */
+}
+
+/* Titre de chaque service */
+.service-box h3 {
+  font-size: 18px;                  /* Taille du titre / size dyal titre */
+  color: #007BFF;                   /* Bleu Calm / color calm */
+  margin-bottom: 10px;
+}
+
+/* Description */
+.service-box p {
+  font-size: 14px;                  /* Texte simple / text sahl */
+  color: #555;                      /* Gris doux / color mzyan */
+  margin-bottom: 15px;
+}
+
+/* Lien “En savoir plus” */
+.service-box a {
+  text-decoration: none;           /* soulignement / bla underline */
+  color: black;                  /* Bleu Calm / color calm */
+  font-weight: bold;               /* Texte gras / bold */
+}
+
+
